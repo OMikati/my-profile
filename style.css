@@ -1,0 +1,87 @@
+body {
+  background-color: #f4f4f4;
+  font-family: 'Roboto', sans-serif;
+  color: #1f2937;
+}
+
+/* Layout */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* Card design */
+.card-white {
+  background: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Reusable utilities */
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Button */
+.btn-blue {
+  display: inline-block;
+  background-color: #2563EB;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn-blue:hover {
+  background-color: #1E40AF;
+}
+
+/* Typography */
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Inline list */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 20px;
+}
+
+/* Icons */
+.card-white i {
+  font-size: 40px;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 90%;
+  }
+}
